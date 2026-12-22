@@ -1,0 +1,82 @@
+[
+  {
+    "conf": 0.15,
+    "image_counts": {
+      "car": 3,
+      "bus": 1,
+      "truck": 2,
+      "motorcycle": 1
+    },
+    "image_total": 7,
+    "image_elapsed_s": 0.354,
+    "video_counts": {
+      "car": 20,
+      "bus": 0,
+      "truck": 1,
+      "motorcycle": 8
+    },
+    "video_total": 29,
+    "video_unique_tracks": 291,
+    "video_elapsed_s": 5.26
+  },
+  {
+    "conf": 0.25,
+    "image_counts": {
+      "car": 3,
+      "bus": 1,
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "image_total": 6,
+    "image_elapsed_s": 0.021,
+    "video_counts": {
+      "car": 20,
+      "bus": 0,
+      "truck": 1,
+      "motorcycle": 2
+    },
+    "video_total": 23,
+    "video_unique_tracks": 200,
+    "video_elapsed_s": 3.72
+  },
+  {
+    "conf": 0.35,
+    "image_counts": {
+      "car": 3,
+      "bus": 1,
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "image_total": 6,
+    "image_elapsed_s": 0.026,
+    "video_counts": {
+      "car": 20,
+      "bus": 0,
+      "truck": 1,
+      "motorcycle": 1
+    },
+    "video_total": 22,
+    "video_unique_tracks": 139,
+    "video_elapsed_s": 3.69
+  },
+  {
+    "conf": 0.45,
+    "image_counts": {
+      "car": 2,
+      "bus": 1,
+      "truck": 1,
+      "motorcycle": 0
+    },
+    "image_total": 4,
+    "image_elapsed_s": 0.013,
+    "video_counts": {
+      "car": 19,
+      "bus": 0,
+      "truck": 1,
+      "motorcycle": 0
+    },
+    "video_total": 20,
+    "video_unique_tracks": 108,
+    "video_elapsed_s": 3.65
+  }
+]

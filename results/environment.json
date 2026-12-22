@@ -1,0 +1,18 @@
+{
+  "os": "Windows-10-10.0.22631-SP0",
+  "python": "3.10.10",
+  "machine": "AMD64",
+  "packages": {
+    "ultralytics": "8.4.253",
+    "streamlit": "1.65.0",
+    "opencv-python": "5.1.0.95",
+    "imageio-ffmpeg": "0.8.2",
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "numpy": "2.2.6",
+    "pillow": "12.3.0",
+    "pytest": "9.2.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU 8GB",
+  "cuda": "12.4"
+}

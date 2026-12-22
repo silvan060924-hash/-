@@ -1,0 +1,32 @@
+{
+  "task": "video",
+  "source": "sample_traffic.mp4",
+  "model": "yolov8n.pt (COCO pretrained)",
+  "confidence_threshold": 0.25,
+  "iou_threshold": 0.45,
+  "counts": {
+    "car": 20,
+    "bus": 0,
+    "truck": 1,
+    "motorcycle": 2
+  },
+  "counts_zh": {
+    "汽车": 20,
+    "公交车": 0,
+    "卡车": 1,
+    "摩托车": 2
+  },
+  "total_crossed": 23,
+  "unique_tracks": 200,
+  "frames_processed": 288,
+  "fps": 24.0,
+  "processed_resolution": [
+    1280,
+    720
+  ],
+  "line_orientation": "horizontal",
+  "line_position": 0.78,
+  "output_video": "video_20261222_233952_c30fcc.mp4",
+  "output_codec": "H.264 / MP4",
+  "elapsed_seconds": 7.26
+}

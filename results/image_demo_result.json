@@ -1,0 +1,89 @@
+{
+  "task": "image",
+  "source": "sample_city.jpg",
+  "model": "yolov8n.pt (COCO pretrained)",
+  "confidence_threshold": 0.25,
+  "iou_threshold": 0.45,
+  "counts": {
+    "car": 3,
+    "bus": 1,
+    "truck": 1,
+    "motorcycle": 1
+  },
+  "counts_zh": {
+    "汽车": 3,
+    "公交车": 1,
+    "卡车": 1,
+    "摩托车": 1
+  },
+  "total": 6,
+  "detections": [
+    {
+      "class": "truck",
+      "class_zh": "卡车",
+      "confidence": 0.87,
+      "box_xyxy": [
+        574,
+        318,
+        1256,
+        698
+      ]
+    },
+    {
+      "class": "bus",
+      "class_zh": "公交车",
+      "confidence": 0.834,
+      "box_xyxy": [
+        161,
+        5,
+        474,
+        363
+      ]
+    },
+    {
+      "class": "car",
+      "class_zh": "汽车",
+      "confidence": 0.803,
+      "box_xyxy": [
+        0,
+        364,
+        156,
+        677
+      ]
+    },
+    {
+      "class": "car",
+      "class_zh": "汽车",
+      "confidence": 0.749,
+      "box_xyxy": [
+        1292,
+        313,
+        1599,
+        577
+      ]
+    },
+    {
+      "class": "car",
+      "class_zh": "汽车",
+      "confidence": 0.412,
+      "box_xyxy": [
+        1305,
+        542,
+        1599,
+        700
+      ]
+    },
+    {
+      "class": "motorcycle",
+      "class_zh": "摩托车",
+      "confidence": 0.406,
+      "box_xyxy": [
+        343,
+        345,
+        472,
+        485
+      ]
+    }
+  ],
+  "output_image": "image_20261222_233923_aee12d.jpg"
+}

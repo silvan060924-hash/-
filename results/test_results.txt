@@ -1,0 +1,22 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.10, pytest-9.2.0, pluggy-1.7.0 -- D:\python3.10\python.exe
+cachedir: .pytest_cache
+rootdir: D:\deep seek harness\vehicle_detection_counter
+plugins: anyio-4.16.0
+collecting ... collected 13 items
+
+tests/test_core.py::test_box_iou_basic PASSED                            [  7%]
+tests/test_core.py::test_tracker_keeps_id_across_frames_and_short_gap PASSED [ 15%]
+tests/test_core.py::test_tracker_creates_new_id_after_long_gap PASSED    [ 23%]
+tests/test_core.py::test_tracker_does_not_match_different_classes PASSED [ 30%]
+tests/test_core.py::test_line_counter_counts_once_with_hysteresis PASSED [ 38%]
+tests/test_core.py::test_line_counter_ignores_jitter_inside_margin PASSED [ 46%]
+tests/test_core.py::test_vertical_line_counts_bus_once PASSED            [ 53%]
+tests/test_core.py::test_detection_counts_only_vehicle_classes PASSED    [ 61%]
+tests/test_core.py::test_process_image_draws_and_counts PASSED           [ 69%]
+tests/test_core.py::test_decode_invalid_image_raises PASSED              [ 76%]
+tests/test_core.py::test_process_video_end_to_end PASSED                 [ 84%]
+tests/test_integration.py::test_real_model_detects_four_vehicle_types_on_sample_image PASSED [ 92%]
+tests/test_integration.py::test_real_model_tracks_and_counts_sample_video PASSED [100%]
+
+============================= 13 passed in 9.22s ==============================
